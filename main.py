@@ -2,37 +2,41 @@
 
 Pure standard library, no network, no dependencies. The formula is a
 copy-paste template: three subject line variants, a personalized opener
-with self-explanatory placeholders, one low-friction call to action, and
-a value-first follow-up. It works for any product because every
+with self-explanatory placeholders, one low-friction call to action, a
+no-pitch P.S., a value-first follow-up, and a Day 10 breakup line. It
+works for any product because every
 product-specific detail is a bracketed blank a rep fills in seconds.
 """
 
 import os
 
-ENTRY = """(Fill every [bracket] with a real detail, then delete this line.)
+ENTRY = """(Fill [brackets] with real details; delete.)
 
 SUBJECT — pick one:
-1. [Company] + [pain in 3 words]
+1. [Pain in 3 words] at [Company]?
 2. Idea for [team] after [trigger, 3 words]
 3. How [similar company] got [result]
 
 EMAIL:
 Hi [Name],
 
-Saw [trigger: launch / hire / post] at [Company] — congrats. When that happens, [team] usually feels [pain] first, especially [specific moment when it bites].
+Saw [trigger: launch / hire / funding / post] at [Company]. That usually means [pain] for your team, worst at [moment it bites, e.g. deadline week].
 
-[Product] helps [team] get [result] without [workaround they hate]. [Similar company] used it to [proof: number + timeframe]. (No proof yet? Delete that sentence — the offer still works.)
+[Product] helps [team] get [result] without [workaround they hate]. [Similar company] used it to [proof, e.g. save 5 hrs/week]. (Delete if no proof.)
 
-Worth a 15-minute look? Reply "Tue 10:30" or "Thu 2:00" and I'll send the invite plus a one-page summary first. No deck, no pitch marathon.
+Open to 15 minutes? Reply "[Tue 10:30 ET]" or "[Thu 2:00 ET]" — I'll send the invite + a 1-page summary first.
 
 Thanks,
+[Your name], [Role] at [Product]
+
+P.S. [Genuine line on their work — no pitch.]
+
+FOLLOW-UP (Day 3, same thread):
+Hi [Name] — made a 1-page [checklist/teardown]: 3 ways to cut [pain] after [trigger]. Want it here? If not a priority, reply "close" and I'll stop.
+
 [Your name]
-[Role], [Product]
 
-FOLLOW-UP (Day 3) — same thread:
-Hi [Name] — I made a short [checklist/teardown] on fixing [pain] for teams like yours. Want me to send it? If it's not a priority, reply "close" and I'll leave it there.
-
-[Your name]"""
+BREAKUP (Day 10): [Name], should I close this out — or is [pain] worth revisiting later?"""
 
 
 def write_entry(path):
